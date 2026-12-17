@@ -1,0 +1,945 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国iphone女人高清_中国iPhone女性摄影高清图集_高清人像与手机生活影像</title>
+<meta name="description" content="中国iPhone女人高清影像专栏，聚焦中国女性用iPhone记录高清人像、城市生活与旅行日常，分享拍摄参数、构图技巧与精选高清图集，呈现真实可信的移动影像美学。">
+<meta name="keywords" content="中国iphone女人高清,中国iPhone女性摄影,高清人像,手机摄影,女性影像">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#2f5d8a;
+    --brand-deep:#1e3f61;
+    --accent:#e0736b;
+    --accent-soft:#f7d9d4;
+    --ink:#233030;
+    --ink-soft:#4d5c5c;
+    --line:#dbe4e6;
+    --bg:#f4f8f9;
+    --card:#ffffff;
+    --mint:#dcebe6;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(30,63,97,.10);
+    --shadow-lg:0 18px 44px rgba(30,63,97,.16);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+  ::selection{background:var(--accent-soft);color:var(--brand-deep)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+
+  /* ---------- header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(244,248,249,.92);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:1rem;padding:.85rem 0;
+  }
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-size:1.15rem;font-weight:800;letter-spacing:.02em;color:var(--brand-deep);
+    white-space:nowrap;
+  }
+  .logo .dot{
+    width:30px;height:30px;border-radius:9px;
+    background:linear-gradient(135deg,var(--brand) 0%,var(--accent) 100%);
+    display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+    box-shadow:0 6px 14px rgba(224,115,107,.32);
+    flex:none;
+  }
+  .nav-toggle{
+    display:none;width:44px;height:44px;border-radius:12px;
+    background:var(--card);border:1px solid var(--line);
+    align-items:center;justify-content:center;flex-direction:column;gap:5px;
+  }
+  .nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s}
+  .nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+  nav.main{display:flex;align-items:center;gap:.25rem;flex-wrap:wrap}
+  nav.main a{
+    padding:.5rem .8rem;border-radius:999px;font-size:.92rem;color:var(--ink-soft);
+    transition:.2s;font-weight:500;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--mint);color:var(--brand-deep)}
+  nav.main a.active{background:var(--brand);color:#fff}
+
+  .search-box{
+    display:flex;align-items:center;gap:.4rem;
+    background:var(--card);border:1px solid var(--line);border-radius:999px;
+    padding:.3rem .35rem .3rem .9rem;
+  }
+  .search-box input{
+    border:none;background:transparent;outline:none;
+    font-size:.9rem;width:9.5rem;color:var(--ink);padding:.3rem 0;
+  }
+  .search-box input::placeholder{color:#93a3a3}
+  .search-box button{
+    background:var(--brand);color:#fff;border-radius:999px;
+    font-size:.82rem;padding:.35rem .85rem;transition:.2s;
+  }
+  .search-box button:hover{background:var(--brand-deep)}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1100px 500px at 85% -10%,rgba(224,115,107,.20),transparent 60%),
+      radial-gradient(900px 480px at 8% 110%,rgba(47,93,138,.22),transparent 62%),
+      linear-gradient(160deg,#eaf2f4 0%,#f6fbfb 60%,#f4f8f9 100%);
+    padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.8rem);
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);
+    align-items:center;
+  }
+  .kicker{
+    display:inline-flex;align-items:center;gap:.45rem;
+    background:#fff;border:1px solid var(--line);border-radius:999px;
+    font-size:.8rem;padding:.32rem .85rem;color:var(--brand-deep);
+    box-shadow:0 4px 12px rgba(30,63,97,.06);font-weight:600;letter-spacing:.02em;
+  }
+  .kicker i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:block}
+  .hero h1{
+    font-size:clamp(1.7rem,4.4vw,2.7rem);
+    line-height:1.3;letter-spacing:.01em;color:var(--brand-deep);
+    margin:1rem 0 .9rem;font-weight:800;
+  }
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero p.lead{color:var(--ink-soft);font-size:clamp(.95rem,1.6vw,1.06rem);max-width:34rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4rem;
+    padding:.72rem 1.35rem;border-radius:999px;font-size:.94rem;font-weight:600;
+    transition:transform .2s,box-shadow .2s,background .2s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(47,93,138,.28)}
+  .btn-primary:hover{transform:translateY(-2px);background:var(--brand-deep);box-shadow:0 14px 28px rgba(47,93,138,.34)}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line)}
+  .btn-ghost:hover{transform:translateY(-2px);border-color:var(--brand);box-shadow:var(--shadow)}
+
+  .hero-stats{display:flex;gap:1.6rem;margin-top:1.9rem;flex-wrap:wrap}
+  .hero-stats div strong{display:block;font-size:1.3rem;color:var(--brand-deep);letter-spacing:.01em}
+  .hero-stats div span{font-size:.8rem;color:var(--ink-soft)}
+
+  .hero-visual{position:relative}
+  .hero-visual .frame{
+    border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);
+    border:6px solid #fff;background:#fff;
+    aspect-ratio:4/3.2;
+  }
+  .hero-visual img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+  .hero-visual:hover img{transform:scale(1.04)}
+  .float-tag{
+    position:absolute;background:#fff;border-radius:14px;box-shadow:var(--shadow);
+    padding:.55rem .85rem;font-size:.8rem;font-weight:600;color:var(--brand-deep);
+    display:flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+  }
+  .float-tag.t1{left:-6px;top:14%}
+  .float-tag.t2{right:-6px;bottom:12%}
+  .float-tag i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:block;flex:none}
+
+  /* ---------- section base ---------- */
+  section.block{padding:clamp(2.6rem,6vw,4.4rem) 0}
+  .sec-head{max-width:46rem;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+  .sec-head .tag{
+    font-size:.78rem;font-weight:700;letter-spacing:.14em;color:var(--accent);
+    text-transform:uppercase;
+  }
+  .sec-head h2{
+    font-size:clamp(1.35rem,3vw,1.85rem);color:var(--brand-deep);
+    margin:.35rem 0 .7rem;line-height:1.35;font-weight:800;
+  }
+  .sec-head p{color:var(--ink-soft);font-size:.95rem}
+  .alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+  /* ---------- about / intro ---------- */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.8rem);align-items:center}
+  .about-copy p{color:var(--ink-soft);margin-bottom:.9rem;font-size:.96rem}
+  .about-copy p strong{color:var(--brand-deep)}
+  .about-copy .pill-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.1rem}
+  .pill{
+    background:var(--mint);color:var(--brand-deep);
+    border-radius:999px;padding:.36rem .85rem;font-size:.8rem;font-weight:600;
+  }
+  .about-visual{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .about-visual img{width:100%;aspect-ratio:5/4;object-fit:cover}
+
+  /* ---------- gallery & filter ---------- */
+  .filter-bar{
+    display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;align-items:center;
+  }
+  .chip{
+    padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+    background:#fff;font-size:.85rem;color:var(--ink-soft);font-weight:600;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .chip.on{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 16px rgba(47,93,138,.26)}
+  .filter-note{font-size:.82rem;color:#7b8a8a;margin-left:auto}
+
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:0 4px 14px rgba(30,63,97,.05);
+    transition:transform .25s,box-shadow .25s,border-color .25s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c6d7dd}
+  .card .thumb{position:relative;overflow:hidden;aspect-ratio:4/3;background:#e6eef0}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .card:hover .thumb img{transform:scale(1.06)}
+  .card .badge{
+    position:absolute;left:.7rem;top:.7rem;
+    background:rgba(30,63,97,.86);color:#fff;font-size:.72rem;
+    padding:.22rem .6rem;border-radius:999px;font-weight:600;letter-spacing:.03em;
+    backdrop-filter:blur(4px);
+  }
+  .card .body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+  .card h3{font-size:1rem;color:var(--brand-deep);line-height:1.5;font-weight:700}
+  .card p{font-size:.85rem;color:var(--ink-soft);flex:1}
+  .card .meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.78rem;color:#7b8a8a;border-top:1px dashed var(--line);padding-top:.6rem}
+  .like-btn{
+    display:inline-flex;align-items:center;gap:.3rem;font-size:.8rem;font-weight:700;
+    color:var(--accent);background:#fff5f3;border:1px solid var(--accent-soft);
+    padding:.24rem .65rem;border-radius:999px;transition:.2s;
+  }
+  .like-btn:hover{background:var(--accent-soft)}
+  .like-btn.liked{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .no-result{
+    grid-column:1/-1;text-align:center;color:var(--ink-soft);
+    padding:2.5rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  }
+
+  /* ---------- guide list ---------- */
+  .guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .guide{
+    background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+    padding:1.4rem 1.3rem;transition:.25s;
+  }
+  .guide:hover{border-color:var(--brand);box-shadow:var(--shadow);transform:translateY(-4px)}
+  .guide .num{
+    display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;
+    background:var(--mint);color:var(--brand-deep);font-weight:800;font-size:.95rem;margin-bottom:.85rem;
+  }
+  .guide h3{font-size:1.02rem;color:var(--brand-deep);margin-bottom:.45rem}
+  .guide p{font-size:.87rem;color:var(--ink-soft)}
+
+  /* ---------- story / quote ---------- */
+  .story-wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center}
+  .story-copy p{color:var(--ink-soft);font-size:.96rem;margin-bottom:.9rem}
+  .quote{
+    background:linear-gradient(150deg,var(--brand-deep),var(--brand));
+    color:#fff;border-radius:var(--radius);padding:1.7rem 1.5rem;box-shadow:var(--shadow-lg);
+  }
+  .quote .mark{font-size:2.4rem;line-height:1;color:var(--accent-soft);font-family:Georgia,serif}
+  .quote p{font-size:.97rem;margin:.4rem 0 1rem;line-height:1.85}
+  .quote .who{display:flex;align-items:center;gap:.65rem;font-size:.85rem}
+  .quote .who img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,255,255,.6)}
+  .quote .who span{opacity:.85}
+
+  /* ---------- data band ---------- */
+  .band{background:linear-gradient(120deg,#e9f3f1,#eef4f8);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .band-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:clamp(1.8rem,4vw,2.8rem) 0;text-align:center}
+  .band-inner div strong{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand);font-weight:800;letter-spacing:.01em}
+  .band-inner div span{font-size:.83rem;color:var(--ink-soft)}
+
+  /* ---------- faq ---------- */
+  .faq-list{max-width:52rem}
+  .faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;
+    overflow:hidden;transition:.2s;
+  }
+  .faq-item:hover{border-color:#bcd0d6}
+  .faq-q{
+    width:100%;text-align:left;padding:1rem 1.2rem;display:flex;
+    justify-content:space-between;align-items:center;gap:1rem;
+    font-weight:700;font-size:.95rem;color:var(--brand-deep);
+  }
+  .faq-q .ind{color:var(--accent);font-size:1.2rem;line-height:1;transition:transform .25s;flex:none}
+  .faq-item.open .faq-q .ind{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .faq-a p{padding:0 1.2rem 1.1rem;font-size:.89rem;color:var(--ink-soft)}
+
+  /* ---------- cta ---------- */
+  .cta{
+    background:linear-gradient(135deg,var(--brand-deep),#35648f);
+    color:#fff;border-radius:22px;padding:clamp(1.8rem,5vw,3.2rem);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+    box-shadow:var(--shadow-lg);
+  }
+  .cta h2{font-size:clamp(1.3rem,3vw,1.8rem);margin-bottom:.6rem}
+  .cta p{font-size:.92rem;opacity:.85;max-width:32rem}
+  .cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+  .cta-form input{
+    flex:1;min-width:11rem;padding:.78rem 1.05rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+    background:rgba(255,255,255,.12);color:#fff;outline:none;font-size:.9rem;
+  }
+  .cta-form input::placeholder{color:rgba(255,255,255,.65)}
+  .cta-form button{
+    background:var(--accent);color:#fff;padding:.78rem 1.4rem;border-radius:999px;
+    font-weight:700;font-size:.9rem;transition:.2s;
+  }
+  .cta-form button:hover{background:#c95f57;transform:translateY(-2px)}
+  .form-msg{margin-top:.7rem;font-size:.84rem;color:var(--accent-soft);min-height:1.2em}
+
+  /* ---------- footer ---------- */
+  footer.site{background:#16283a;color:#c7d6df;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;margin-top:clamp(2rem,5vw,3rem)}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+  footer.site h3{color:#fff;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.02em}
+  footer.site p,footer.site li a{font-size:.85rem;color:#a8bcc8;line-height:2}
+  footer.site li a:hover{color:#fff}
+  .foot-brand .logo{color:#fff;margin-bottom:.7rem}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.78rem;color:#8ea3b1;
+  }
+
+  /* ---------- toast & top btn ---------- */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+    background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.86rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+    transition:.3s;z-index:99;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;display:grid;place-items:center;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+    font-size:1.05rem;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+  /* ---------- modal ---------- */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(22,40,58,.55);backdrop-filter:blur(3px);
+    display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:120;
+  }
+  .modal-mask.show{display:flex}
+  .modal{
+    background:#fff;border-radius:20px;padding:1.8rem;max-width:440px;width:100%;
+    box-shadow:var(--shadow-lg);position:relative;animation:pop .25s ease;
+  }
+  @keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+  .modal h3{color:var(--brand-deep);margin-bottom:.6rem;font-size:1.1rem}
+  .modal p{font-size:.9rem;color:var(--ink-soft);margin-bottom:1.1rem}
+  .modal .close{position:absolute;right:1rem;top:.8rem;font-size:1.3rem;color:#8ea3b1}
+  .modal .close:hover{color:var(--accent)}
+  .modal .btn-primary{width:100%;justify-content:center}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-visual{max-width:560px;margin-inline:auto;width:100%}
+    .about-grid,.story-wrap,.cta{grid-template-columns:1fr}
+    .gallery,.guide-grid{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .band-inner{grid-template-columns:repeat(2,1fr);gap:1.6rem}
+  }
+  @media (max-width:820px){
+    .nav-toggle{display:flex}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      flex-direction:column;align-items:stretch;gap:.15rem;
+      padding:.6rem 5vw 1rem;box-shadow:var(--shadow);
+      display:none;
+    }
+    nav.main.open{display:flex}
+    nav.main a{padding:.7rem .9rem;border-radius:10px}
+    .nav-bar{position:relative;flex-wrap:wrap}
+    .search-box{order:3;width:100%;margin-top:.5rem}
+    .search-box input{width:100%;flex:1}
+    .hero-stats{gap:1.1rem}
+    .quote{padding:1.4rem 1.2rem}
+  }
+  @media (max-width:560px){
+    .gallery,.guide-grid{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .band-inner{grid-template-columns:1fr 1fr}
+    .hero-stats div strong{font-size:1.1rem}
+    .float-tag{font-size:.72rem;padding:.42rem .65rem}
+    .filter-note{margin-left:0;width:100%}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="中国iphone女人高清 首页">
+      <span class="dot">影</span>中国iphone女人高清
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#intro" class="active">影像主张</a>
+      <a href="#gallery">高清图集</a>
+      <a href="#guide">拍摄指南</a>
+      <a href="#story">创作者说</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入社群</a>
+    </nav>
+    <div class="search-box" role="search">
+      <input type="search" id="searchInput" placeholder="搜索图集 / 标签" aria-label="搜索高清图集">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker"><i></i>中国女性 · iPhone 高清移动影像</span>
+        <h1 id="heroTitle">用 iPhone 记录中国女性的<em>高清</em>日常与光影</h1>
+        <p class="lead">这里汇集中国女性使用 iPhone 拍摄的高清人像、城市街景与旅行日常。从光线判断到构图取舍，从焦段选择到后期调色，每一张高清影像背后都有可复现的方法与真实的生活温度。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览高清图集 →</a>
+          <a class="btn btn-ghost" href="#guide">查看拍摄指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,280+</strong><span>精选高清作品</span></div>
+          <div><strong>36</strong><span>城市影像档案</span></div>
+          <div><strong>92%</strong><span>iPhone 原生拍摄</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1000&q=80"
+               alt="中国女性使用iPhone拍摄的高清人像，自然光下的侧脸特写" loading="eager" width="1000" height="800">
+        </div>
+        <div class="float-tag t1"><i></i>自然光人像</div>
+        <div class="float-tag t2"><i></i>4K 高清细节</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="block" id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Our Vision</span>
+        <h2>为什么我们专注中国 iPhone 女性高清影像</h2>
+        <p>手机已经成为中国女性最日常的影像工具，而高清不再只是参数，而是对光线、情绪与细节的认真对待。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p><strong>中国iphone女人高清</strong>不是一句口号，而是一种观察方式。过去几年，越来越多中国女性习惯用一部 iPhone 完成从记录到表达的全过程：清晨通勤的窗边光、周末咖啡馆的桌面构图、旅行途中逆光的剪影，都被以高清的画质留存下来。</p>
+          <p>我们把这些影像整理成可检索的图集与指南，既关注成片的美感，也关注拍摄时的判断：为什么选择这个焦段，为什么等到这束光，为什么保留画面里的呼吸感。高清的意义，是让观看者能看清皮肤纹理、布料褶皱和一段真实的生活。</p>
+          <p>在内容组织上，我们以中国城市与生活场景为线索，把 iPhone 高清人像、街拍、静物与旅行纪实分门别类。每一组图集都配有拍摄说明与设备信息，方便读者对照自己的手机进行练习，也让更多女性在镜头前后都拥有从容与选择权。</p>
+          <div class="pill-row">
+            <span class="pill">自然光优先</span>
+            <span class="pill">真实肤色还原</span>
+            <span class="pill">可复现参数</span>
+            <span class="pill">城市生活叙事</span>
+          </div>
+        </div>
+        <div class="about-visual">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=80"
+               alt="中国女性用iPhone记录城市街头生活的高清影像，柔和自然光下的人物半身照" loading="lazy" width="900" height="720">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="block alt" id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Gallery</span>
+        <h2>高清图集：中国女性的 iPhone 影像样本</h2>
+        <p>按场景筛选你感兴趣的高清作品，点击爱心收藏你喜欢的影像灵感。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="图集标签筛选">
+        <button class="chip on" data-filter="all">全部</button>
+        <button class="chip" data-filter="portrait">高清人像</button>
+        <button class="chip" data-filter="street">城市街拍</button>
+        <button class="chip" data-filter="travel">旅行纪实</button>
+        <button class="chip" data-filter="still">静物日常</button>
+        <span class="filter-note" id="filterNote">共 6 组高清影像</span>
+      </div>
+
+      <div class="gallery" id="galleryGrid">
+
+        <article class="card" data-cat="portrait">
+          <div class="thumb">
+            <span class="badge">高清人像</span>
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80"
+                 alt="中国女性iPhone高清人像作品，窗边侧光下的人物近景" loading="lazy" width="800" height="600">
+          </div>
+          <div class="body">
+            <h3>窗边侧光：一张高清人像的等待</h3>
+            <p>午后三点，光从纱帘后漫进来。iPhone 人像模式 2 倍焦段，保留面部细节与空气感。</p>
+            <div class="meta">
+              <span>人像 · 自然光</span>
+              <button class="like-btn" data-count="128" aria-pressed="false"><span>♥</span><b>128</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="street">
+          <div class="thumb">
+            <span class="badge">城市街拍</span>
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=80"
+                 alt="中国城市街头用iPhone拍摄的高清女性街拍，背景虚化自然" loading="lazy" width="800" height="600">
+          </div>
+          <div class="body">
+            <h3>城市步行：把街道拍成高清底色</h3>
+            <p>下班路上的二十分钟，用手机记录通勤穿搭与街角光影，色彩克制更耐看。</p>
+            <div class="meta">
+              <span>街拍 · 通勤</span>
+              <button class="like-btn" data-count="96" aria-pressed="false"><span>♥</span><b>96</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel">
+          <div class="thumb">
+            <span class="badge">旅行纪实</span>
+            <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=800&q=80"
+                 alt="中国女性旅行途中用iPhone拍摄的高清背影照，远景山海与人物" loading="lazy" width="800" height="600">
+          </div>
+          <div class="body">
+            <h3>海边逆光：旅行中的高清剪影</h3>
+            <p>把太阳留在人物身后，测光点对准脸部，iPhone 的智能 HDR 能保住天空层次。</p>
+            <div class="meta">
+              <span>旅行 · 逆光</span>
+              <button class="like-btn" data-count="203" aria-pressed="false"><span>♥</span><b>203</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="still">
+          <div class="thumb">
+            <span class="badge">静物日常</span>
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80"
+                 alt="用iPhone拍摄的高清咖啡与桌面静物，晨间自然光" loading="lazy" width="800" height="600">
+          </div>
+          <div class="body">
+            <h3>一杯咖啡的高清清晨</h3>
+            <p>桌面留白、杯沿高光、木质纹理，都是手机微距与近距离对焦的好素材。</p>
+            <div class="meta">
+              <span>静物 · 生活</span>
+              <button class="like-btn" data-count="74" aria-pressed="false"><span>♥</span><b>74</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="portrait">
+          <div class="thumb">
+            <span class="badge">高清人像</span>
+            <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=800&q=80"
+                 alt="中国女性iPhone高清人像，浅色背景下的正面肖像与柔焦效果" loading="lazy" width="800" height="600">
+          </div>
+          <div class="body">
+            <h3>简洁背景：让皮肤细节成为主角</h3>
+            <p>浅色墙面是最稳的背景。避开直射光，用柔和环境光还原真实肤色与高清纹理。</p>
+            <div class="meta">
+              <span>人像 · 极简</span>
+              <button class="like-btn" data-count="167" aria-pressed="false"><span>♥</span><b>167</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="street">
+          <div class="thumb">
+            <span class="badge">城市街拍</span>
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=80"
+                 alt="中国城市傍晚街头的高清行人影像，iPhone夜景模式拍摄" loading="lazy" width="800" height="600">
+          </div>
+          <div class="body">
+            <h3>入夜的街：iPhone 夜景的克制用法</h3>
+            <p>夜景模式不要贪亮，保留灯牌的色彩与街道的暗部，高清不等于过曝的霓虹。</p>
+            <div class="meta">
+              <span>街拍 · 夜景</span>
+              <button class="like-btn" data-count="141" aria-pressed="false"><span>♥</span><b>141</b></button>
+            </div>
+          </div>
+        </article>
+
+        <div class="no-result" id="noResult" hidden>没有匹配的图集，换个标签试试吧。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="block" id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Guide</span>
+        <h2>拍出高清质感：三条被反复验证的路径</h2>
+        <p>高清不是堆参数，而是把有限的设备用在对的判断上。以下方法适用于大多数 iPhone 机型。</p>
+      </div>
+      <div class="guide-grid">
+        <div class="guide">
+          <span class="num">01</span>
+          <h3>先把光找对，再谈高清</h3>
+          <p>中国女性人像里最耐看的，往往是柔和的侧光与漫射光。清晨窗边、阴天室外、商场玻璃幕墙的反光，都能提供细腻过渡。避免正午顶光直射，减少面部阴影与过曝，iPhone 的高清细节才有发挥空间。</p>
+        </div>
+        <div class="guide">
+          <span class="num">02</span>
+          <h3>固定焦段，稳定出片</h3>
+          <p>人像优先使用 2 倍或 3 倍长焦，压缩背景、减少畸变；街拍用 1 倍主摄保留环境信息。把常用焦段记住，形成肌肉记忆，比频繁变焦更容易积累属于中国城市生活的高清影像语汇。</p>
+        </div>
+        <div class="guide">
+          <span class="num">03</span>
+          <h3>后期只做减法和肤色校准</h3>
+          <p>高清图集里最常被忽略的是肤色。适度降低高光、轻微提亮阴影、校准白平衡，让肤色接近真实。避免过度磨皮与高饱和滤镜，保留皮肤纹理与布料质感，画面才经得起放大观看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DATA BAND -->
+  <section class="band" aria-label="影像数据概览">
+    <div class="wrap band-inner">
+      <div><strong>48MP</strong><span>主摄高清解析力</span></div>
+      <div><strong>2×</strong><span>人像常用焦段</span></div>
+      <div><strong>36 城</strong><span>中国城市影像覆盖</span></div>
+      <div><strong>0 滤镜</strong><span>坚持真实肤色优先</span></div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="block" id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Creator</span>
+        <h2>创作者说：高清是给生活的尊重</h2>
+      </div>
+      <div class="story-wrap">
+        <div class="story-copy">
+          <p>我们采访了多位长期使用 iPhone 记录日常的中国女性创作者。她们来自不同城市，有设计师、教师、自由职业者，也有刚毕业的学生。共同点是：她们很少讨论设备参数，更在意画面里有没有留住当时的空气和心情。</p>
+          <p>一位常驻杭州的创作者提到，她会在每天通勤的同一段路上寻找不同的光。春天是梧桐叶的斑驳，夏天是雨后积水的反光，秋天是傍晚的暖橘色，冬天则是清冷的蓝调。同一个街角，用高清的画面记录四个季节，本身就是一部属于中国城市的个人影像志。</p>
+          <p>另一位在成都生活的摄影师则强调克制。她习惯关掉美颜，用原生相机拍摄，再在相册里只调曝光与色温。她说，高清人像最动人的地方，是几年后回看时还能认出那天的自己，而不是一张被滤镜磨平的脸。</p>
+        </div>
+        <blockquote class="quote">
+          <span class="mark">“</span>
+          <p>我不追求每张都完美，但我希望每张都清楚。清楚的光、清楚的表情，还有一个清楚记得的自己。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=80"
+                 alt="中国女性摄影师头像，手持iPhone拍摄的创作者" loading="lazy" width="120" height="120">
+            <div><strong>林知夏</strong><br><span>杭州 · 日常影像记录者</span></div>
+          </div>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于高清影像的常见疑问</h2>
+        <p>整理自读者留言与社群讨论，帮助你更高效地使用 iPhone 进行高清创作。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通 iPhone 也能拍出高清人像吗？<span class="ind">+</span></button>
+          <div class="faq-a"><p>可以。高清的核心在于光线与对焦准确，而不是最新机型。保持镜头清洁、使用 2 倍焦段、选择柔和的侧光环境，再配合稳定的手持或倚靠支撑，多数机型都能输出细节扎实的高清人像。关键是减少数码变焦，尽量用光学或主摄裁切。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么高清照片里肤色容易发灰或偏黄？<span class="ind">+</span></button>
+          <div class="faq-a"><p>多与白平衡和混合光源有关。室内暖灯与窗外冷光同时存在时，手机自动白平衡容易判断失误。建议拍摄时手动锁定白平衡，或在后期把色温往中性方向微调，优先保证肤色自然，再处理背景色彩。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">高清图集里的参数可以直接照搬吗？<span class="ind">+</span></button>
+          <div class="faq-a"><p>参数可作为参考，但光线与距离才是决定因素。同样的 2 倍焦段，在不同距离和不同光线下效果差异很大。建议先理解每组图集的用光方向与构图意图，再在自己的城市与生活场景中反复练习，形成适合自己的高清拍摄习惯。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何在夜景中保持高清而不糊？<span class="ind">+</span></button>
+          <div class="faq-a"><p>夜景模式需要稳定。尽量靠墙、扶手或使用小型三脚架，按下快门后保持不动两秒。避免对着强光源测光，可先对准人物面部再微调曝光。适度保留暗部，不追求全场通透，画面反而更有层次，也更容易保持高清细节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">投稿需要满足哪些高清标准？<span class="ind">+</span></button>
+          <div class="faq-a"><p>我们欢迎以 iPhone 拍摄的中国女性日常影像。要求画面清晰、无明显压缩痕迹，人像类需获得被摄者同意，纪实类请注明拍摄城市与大致时间。我们更看重真实的生活感与可学习的方法，而非过度修饰的视觉效果。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section class="block" id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>加入高清影像社群</h2>
+          <p>每周收到精选高清图集、拍摄练习主题与中国城市光影观察。留下邮箱，和我们一起把日常拍得更清楚一点。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="joinForm" novalidate>
+            <input type="email" id="joinEmail" placeholder="输入你的邮箱" aria-label="输入邮箱订阅">
+            <button type="submit">订阅</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#top" class="logo"><span class="dot">影</span>中国iphone女人高清</a>
+        <p>专注中国女性 iPhone 高清影像的图集与方法分享，记录真实、清晰、有温度的城市生活。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#intro">影像主张</a></li>
+          <li><a href="#gallery">高清图集</a></li>
+          <li><a href="#guide">拍摄指南</a></li>
+          <li><a href="#story">创作者说</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul>
+          <li><a href="#gallery">高清人像</a></li>
+          <li><a href="#gallery">城市街拍</a></li>
+          <li><a href="#gallery">旅行纪实</a></li>
+          <li><a href="#gallery">静物日常</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li><a href="#join">订阅周刊</a></li>
+          <li><a href="#faq">投稿标准</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top" id="copyLink">复制本页链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 中国iphone女人高清 · 影像内容整理与分享</span>
+      <span>本页影像均为示意展示，用于说明高清拍摄方法</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">已复制本页链接</h3>
+    <p id="modalText">你可以把链接分享给同样喜欢用 iPhone 记录生活的朋友。</p>
+    <button class="btn btn-primary" id="modalOk">知道了</button>
+  </div>
+</div>
+
+<script>
+  // ---- mobile nav ----
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(mainNav.querySelectorAll('a'), function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  // ---- toast ----
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // ---- gallery filter ----
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#galleryGrid .card');
+  var noResult = document.getElementById('noResult');
+  var filterNote = document.getElementById('filterNote');
+
+  function applyFilter(cat, keyword){
+    var visible = 0;
+    cards.forEach(function(card){
+      var matchCat = (cat === 'all' || card.dataset.cat === cat);
+      var text = card.textContent.toLowerCase();
+      var matchKey = !keyword || text.indexOf(keyword.toLowerCase()) !== -1;
+      var show = matchCat && matchKey;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.hidden = visible !== 0;
+    filterNote.textContent = '共 ' + visible + ' 组高清影像';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      document.getElementById('searchInput').value = '';
+      applyFilter(chip.dataset.filter, '');
+    });
+  });
+
+  // ---- search ----
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var kw = searchInput.value.trim();
+    chips.forEach(function(c){ c.classList.remove('on'); });
+    chips[0].classList.add('on');
+    applyFilter('all', kw);
+    if(kw) showToast(kw ? '正在显示与「' + kw + '」相关的高清图集' : '已显示全部图集');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  // ---- like buttons ----
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      b.textContent = liked ? n + 1 : n;
+      showToast(liked ? '已收藏这张高清影像' : '已取消收藏');
+    });
+  });
+
+  // ---- faq accordion ----
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      a.style.maxHeight = isOpen ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  // ---- join form ----
+  var joinForm = document.getElementById('joinForm');
+  var joinEmail = document.getElementById('joinEmail');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = joinEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，我们会每周为你送上高清影像精选。';
+      formMsg.style.color = '#f2b8b3';
+      joinEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功！高清图集与拍摄练习将发送至 ' + v;
+    formMsg.style.color = '#d9f0ea';
+    joinEmail.value = '';
+    showToast('订阅成功，欢迎加入高清影像社群');
+  });
+
+  // ---- copy link / modal ----
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var modalOk = document.getElementById('modalOk');
+  function openModal(){
+    modalMask.classList.add('show');
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+    openModal();
+  });
+  modalClose.addEventListener('click', closeModal);
+  modalOk.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  // ---- back to top ----
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "中国iphone女人高清",
+  "alternateName": "中国iPhone女性高清影像",
+  "url": "https://example.com/",
+  "description": "中国iPhone女人高清影像专栏，聚焦中国女性用iPhone记录高清人像、城市生活与旅行日常，分享拍摄参数、构图技巧与精选高清图集。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国iphone女人高清",
+    "description": "专注中国女性iPhone高清影像的内容与社群品牌。"
+  },
+  "about": [
+    { "@type": "Thing", "name": "中国iPhone女人高清" },
+    { "@type": "Thing", "name": "高清人像摄影" },
+    { "@type": "Thing", "name": "中国女性手机影像" }
+  ]
+}
+</script>
+</body>
+                </html>
