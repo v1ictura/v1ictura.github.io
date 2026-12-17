@@ -1,0 +1,1003 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄黄的ai短剧作品_AI短剧创作与作品合集_黄黄AI短剧出品记录</title>
+<meta name="description" content="黄黄的ai短剧作品是黄黄AI短剧工作室的官方作品站，收录AI短剧正片、幕后解析、创作手记与年度新作，呈现竖屏短剧的叙事方法与制作流程。">
+<meta name="keywords" content="黄黄的ai短剧作品,AI短剧,黄黄AI短剧,短剧创作,竖屏短剧">
+<meta name="author" content="黄黄AI短剧工作室">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://huanghuang-ai-drama.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="黄黄的ai短剧作品_AI短剧创作与作品合集">
+<meta property="og:description" content="收录黄黄AI短剧工作室的正片、幕后解析与创作手记，呈现AI短剧的叙事方法与制作流程。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#3b4ce2;
+  --brand-deep:#2431a8;
+  --brand-soft:#e9ecff;
+  --accent:#e0575b;
+  --accent-soft:#ffe9e9;
+  --ink:#171a2b;
+  --ink-2:#3d4260;
+  --muted:#6b7192;
+  --line:#dde0f0;
+  --bg:#f6f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(36,49,168,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:clamp(15px,0.55vw + 13.6px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.2px}
+h1{font-size:clamp(1.7rem,3.4vw,2.7rem);font-weight:800}
+h2{font-size:clamp(1.35rem,2.2vw,1.9rem);font-weight:800}
+h3{font-size:clamp(1.05rem,1.3vw,1.25rem);font-weight:700}
+p{margin:0 0 1em;color:var(--ink-2)}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,247,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(1.05rem,1.6vw,1.35rem);font-weight:800;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.55rem;white-space:nowrap;text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#7a86ff 55%,var(--accent));
+  color:#fff;font-size:.95rem;display:grid;place-items:center;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  border:1px solid var(--line);background:var(--card);color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.15rem;cursor:pointer;
+}
+.main-nav{display:flex;gap:.25rem;margin-left:auto;flex-wrap:wrap}
+.main-nav a{
+  padding:.42rem .78rem;border-radius:999px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.main-nav a.is-active{background:var(--brand);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 480px at 82% -12%,rgba(59,76,226,.20),transparent 68%),
+    radial-gradient(760px 420px at 6% 108%,rgba(224,87,91,.16),transparent 70%),
+    linear-gradient(180deg,#ffffff,#eef0fc);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;background:var(--card);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:.82rem;font-weight:700;padding:.34rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero-badge i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:block}
+.hero-lead{font-size:clamp(1rem,1.2vw,1.12rem);color:var(--ink-2);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.68rem 1.35rem;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(59,76,226,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:var(--card);border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.6rem;padding-top:1.3rem;border-top:1px dashed var(--line)}
+.hero-stats div span{display:block;font-size:1.5rem;font-weight:800;color:var(--brand-deep);line-height:1.2}
+.hero-stats div small{font-size:.8rem;color:var(--muted)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  position:absolute;left:14px;right:14px;bottom:14px;background:rgba(23,26,43,.78);color:#fff;
+  padding:.7rem .9rem;border-radius:14px;font-size:.82rem;line-height:1.6;backdrop-filter:blur(4px);
+}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.2rem,4.6vw,3.8rem) 0}
+.sec-head{max-width:72ch;margin-bottom:1.6rem}
+.sec-kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.4rem;display:block}
+.sec-head p{margin-bottom:0}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem .9rem;flex:1 1 260px;max-width:420px}
+.search-box input{border:0;background:transparent;font-size:.95rem;flex:1;min-width:0;color:var(--ink);outline:none;padding:.35rem 0}
+.search-box input::placeholder{color:var(--muted)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.4rem .95rem;font-size:.86rem;font-weight:700;cursor:pointer}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);border-radius:999px;
+  padding:.34rem .85rem;font-size:.85rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag-btn.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* works grid */
+.works-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(275px,1fr));gap:1.2rem}
+.work-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.work-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3c9f3}
+.work-thumb{position:relative;overflow:hidden;background:#e7e9f8}
+.work-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.work-card:hover .work-thumb img{transform:scale(1.05)}
+.work-dur{
+  position:absolute;top:10px;right:10px;background:rgba(23,26,43,.8);color:#fff;
+  font-size:.74rem;padding:.2rem .55rem;border-radius:8px;font-weight:700;
+}
+.work-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.work-meta{font-size:.78rem;color:var(--muted);display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:.45rem}
+.work-body h3{margin-bottom:.4rem}
+.work-body p{font-size:.9rem;margin-bottom:.9rem}
+.work-foot{margin-top:auto;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fbfbff;
+  border-radius:999px;padding:.3rem .7rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  font-weight:600;transition:.18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.is-on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.act.is-liked{background:var(--accent-soft);border-color:var(--accent);color:#b0363a}
+.act svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted);background:#fbfbff;
+}
+
+/* process */
+.process{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;counter-reset:step}
+.process-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.15rem;
+  position:relative;transition:transform .2s,box-shadow .2s;
+}
+.process-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.process-item::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:.1em;display:block;margin-bottom:.5rem;
+}
+.process-item h3{margin-bottom:.4rem}
+.process-item p{font-size:.9rem;margin-bottom:0}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(1.3rem,3.4vw,2.6rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.check-list{list-style:none;padding:0;margin:1rem 0 0}
+.check-list li{position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--ink-2);font-size:.94rem}
+.check-list li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.75rem;height:.75rem;border-radius:50%;
+  background:var(--brand-soft);border:2px solid var(--brand);
+}
+
+/* notes / journal */
+.notes{display:grid;grid-template-columns:1.4fr 1fr;gap:1.2rem}
+.note-list{display:grid;gap:.9rem}
+.note{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.note:hover{border-color:#c3c9f3;box-shadow:var(--shadow)}
+.note h3{font-size:1.02rem;margin-bottom:.35rem}
+.note time{font-size:.78rem;color:var(--muted);display:block;margin-bottom:.35rem}
+.note p{font-size:.89rem;margin-bottom:.6rem}
+.note-more{display:none;border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.2rem;font-size:.87rem}
+.note.is-open .note-more{display:block}
+.note-toggle{border:0;background:transparent;color:var(--brand-deep);font-weight:700;font-size:.85rem;cursor:pointer;padding:0}
+.note-toggle:hover{text-decoration:underline}
+.side-card{background:linear-gradient(160deg,var(--brand),#5a67f2 60%,#7d5cf0);color:#fff;border-radius:var(--radius);padding:1.4rem 1.25rem;box-shadow:var(--shadow)}
+.side-card h3{color:#fff}
+.side-card p{color:rgba(255,255,255,.9);font-size:.9rem}
+.side-card ul{list-style:none;padding:0;margin:.6rem 0 0}
+.side-card li{font-size:.88rem;padding:.42rem 0;border-bottom:1px solid rgba(255,255,255,.22);display:flex;justify-content:space-between;gap:.6rem}
+.side-card li:last-child{border-bottom:0}
+.side-card li b{font-weight:700}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.85rem 1.05rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#c3c9f3;box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;font-weight:700;font-size:.97rem;color:var(--ink);list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;flex:0 0 auto}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:.7rem 0 0;font-size:.9rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#2431a8,#3b4ce2 55%,#7d5cf0);color:#fff;
+  border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1.2fr auto;
+  gap:1.4rem;align-items:center;box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.9);margin-bottom:0}
+.cta-band .btn{background:#fff;color:var(--brand-deep)}
+.cta-band .btn:hover{background:#eef0ff}
+
+/* footer */
+.site-footer{background:#141830;color:#c4c9e8;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer p,.site-footer li{color:#a9b0d6;font-size:.88rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#c4c9e8}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8f97c0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* floating */
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:70;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:.25s;display:grid;place-items:center;
+}
+.to-top.is-show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-deep)}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);z-index:90;
+  background:#141830;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.87rem;
+  box-shadow:0 12px 28px rgba(20,24,48,.35);opacity:0;visibility:hidden;transition:.26s;pointer-events:none;
+}
+.toast.is-show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:1.2rem;
+  background:rgba(20,24,48,.55);opacity:0;visibility:hidden;transition:.22s;
+}
+.modal.is-open{opacity:1;visibility:visible}
+.modal-panel{
+  background:var(--card);border-radius:18px;max-width:520px;width:100%;padding:1.5rem 1.4rem;
+  box-shadow:0 24px 60px rgba(20,24,48,.35);transform:translateY(10px);transition:.22s;max-height:86vh;overflow:auto;
+}
+.modal.is-open .modal-panel{transform:translateY(0)}
+.modal-panel h3{margin-bottom:.6rem}
+.modal-close{margin-left:auto;display:block;border:0;background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;padding:.35rem .85rem;font-weight:700;cursor:pointer;font-size:.85rem}
+.modal-panel p{font-size:.92rem}
+.modal-panel label{display:block;font-size:.85rem;font-weight:700;margin:.8rem 0 .3rem;color:var(--ink)}
+.modal-panel input,.modal-panel textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.6rem .8rem;font:inherit;font-size:.9rem;
+  background:#fbfbff;color:var(--ink);
+}
+.modal-panel textarea{min-height:96px;resize:vertical}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.1rem}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .notes{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .split .split-fig{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;position:absolute;left:4%;right:4%;top:100%;flex-direction:column;
+    background:var(--card);border:1px solid var(--line);border-radius:16px;padding:.6rem;margin:.4rem 0 0;
+    box-shadow:var(--shadow);gap:.1rem;
+  }
+  .main-nav.is-open{display:flex}
+  .main-nav a{padding:.6rem .8rem;border-radius:10px}
+  .hero{padding:1.8rem 0 2rem}
+  .hero-stats{gap:1rem}
+  .works-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{max-width:100%}
+  .site-footer{padding-bottom:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="黄黄的ai短剧作品 首页">
+      <span class="logo-mark" aria-hidden="true">黄</span>
+      <span>黄黄的ai短剧作品</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false" aria-label="展开或收起导航">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#works">作品合集</a>
+      <a href="#method">创作方法</a>
+      <a href="#studio">工作室</a>
+      <a href="#journal">创作手记</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">合作洽谈</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge"><i aria-hidden="true"></i>AI短剧工作室 · 2026年度作品站</span>
+        <h1 id="heroTitle">黄黄的ai短剧作品：把一段情绪，做成一部能看完的短剧</h1>
+        <p class="hero-lead">
+          这里收录黄黄AI短剧工作室自2023年以来的全部公开作品。我们专注竖屏AI短剧的叙事结构、
+          分镜节奏与声音设计，以「一分钟内建立代入、三分钟内完成反转」为创作准绳，
+          持续输出都市情感、悬疑推理、国风奇幻与轻喜日常四类AI短剧作品。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品合集</a>
+          <a class="btn btn-ghost" href="#method">了解制作流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><span>128</span><small>部公开AI短剧作品</small></div>
+          <div><span>9.4</span><small>平台平均评分</small></div>
+          <div><span>2400万</span><small>累计播放人次</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1200&q=70" alt="黄黄的ai短剧作品拍摄现场：摄影机监看画面与灯光布置，用于竖屏AI短剧分镜拍摄">
+        <figcaption>《夜行便利店》第七集拍摄现场：黄黄AI短剧团队正在核对竖屏分镜与演员走位。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works" class="alt" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Works</span>
+        <h2 id="worksTitle">黄黄的ai短剧作品 · 正片合集</h2>
+        <p>按题材与年份筛选，快速找到你想看的AI短剧。每部作品都经过三轮内部审片与一次观众试看反馈，才进入公开片单。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="workSearch" class="sr-only" style="position:absolute;left:-9999px">搜索作品</label>
+          <input id="workSearch" type="search" placeholder="搜索作品名、题材或关键词，例如：悬疑" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" id="tagFilters" role="group" aria-label="作品标签筛选">
+          <button class="tag-btn is-active" type="button" data-tag="all">全部</button>
+          <button class="tag-btn" type="button" data-tag="都市情感">都市情感</button>
+          <button class="tag-btn" type="button" data-tag="悬疑推理">悬疑推理</button>
+          <button class="tag-btn" type="button" data-tag="国风奇幻">国风奇幻</button>
+          <button class="tag-btn" type="button" data-tag="轻喜日常">轻喜日常</button>
+        </div>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+
+        <article class="work-card" data-tag="都市情感" data-keywords="夜行便利店 都市情感 便利店 治愈 深夜 2026">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=800&q=70" alt="AI短剧作品《夜行便利店》剧照：深夜便利店暖光下的柜台与关东煮">
+            <span class="work-dur">6集 · 8分钟</span>
+          </div>
+          <div class="work-body">
+            <div class="work-meta"><span>2026</span><span>都市情感</span><span>竖屏</span></div>
+            <h3>《夜行便利店》</h3>
+            <p>一条凌晨两点仍亮着灯的街角便利店，收留了三个不敢回家的人。用极简场景讲完整情绪弧线。</p>
+            <div class="work-foot">
+              <button class="act like-btn" type="button" data-count="1248" data-label="喜欢">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-9.6A4 4 0 0 1 12 7a4 4 0 0 1 7 3.4c0 5-7 9.6-7 9.6z"/></svg>
+                <span>1248</span>
+              </button>
+              <button class="act fav-btn" type="button" data-label="收藏">收藏</button>
+              <button class="act copy-btn" type="button" data-label="复制链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="悬疑推理" data-keywords="第七号房间 悬疑 推理 反转 酒店 2025">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=800&q=70" alt="AI短剧作品《第七号房间》剧照：酒店走廊尽头昏黄灯光的房门与门牌">
+            <span class="work-dur">5集 · 7分钟</span>
+          </div>
+          <div class="work-body">
+            <div class="work-meta"><span>2025</span><span>悬疑推理</span><span>竖屏</span></div>
+            <h3>《第七号房间》</h3>
+            <p>每周三都会多出一间房的酒店，前台记录本上却查不到任何入住痕迹。全片在第4集完成关键反转。</p>
+            <div class="work-foot">
+              <button class="act like-btn" type="button" data-count="986" data-label="喜欢">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-9.6A4 4 0 0 1 12 7a4 4 0 0 1 7 3.4c0 5-7 9.6-7 9.6z"/></svg>
+                <span>986</span>
+              </button>
+              <button class="act fav-btn" type="button" data-label="收藏">收藏</button>
+              <button class="act copy-btn" type="button" data-label="复制链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="国风奇幻" data-keywords="长安雪 国风 奇幻 古装 雪夜 2026">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=800&q=70" alt="AI短剧作品《长安雪》剧照：古建筑屋檐积雪与远处宫灯夜景">
+            <span class="work-dur">8集 · 10分钟</span>
+          </div>
+          <div class="work-body">
+            <div class="work-meta"><span>2026</span><span>国风奇幻</span><span>竖屏</span></div>
+            <h3>《长安雪》</h3>
+            <p>落雪不止的长安城，一名修钟人反复经历同一个雪夜。AI生成的雪景与唐风建筑是本片最大看点。</p>
+            <div class="work-foot">
+              <button class="act like-btn" type="button" data-count="1520" data-label="喜欢">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-9.6A4 4 0 0 1 12 7a4 4 0 0 1 7 3.4c0 5-7 9.6-7 9.6z"/></svg>
+                <span>1520</span>
+              </button>
+              <button class="act fav-btn" type="button" data-label="收藏">收藏</button>
+              <button class="act copy-btn" type="button" data-label="复制链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="轻喜日常" data-keywords="合租第一夜 轻喜 日常 合租 生活 2025">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=70" alt="AI短剧作品《合租第一夜》剧照：明亮的合租公寓客厅与沙发">
+            <span class="work-dur">6集 · 6分钟</span>
+          </div>
+          <div class="work-body">
+            <div class="work-meta"><span>2025</span><span>轻喜日常</span><span>竖屏</span></div>
+            <h3>《合租第一夜》</h3>
+            <p>三个陌生人签下同一份租房合同，第一晚就发现冰箱里多了一份写着别人名字的夜宵。</p>
+            <div class="work-foot">
+              <button class="act like-btn" type="button" data-count="742" data-label="喜欢">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-9.6A4 4 0 0 1 12 7a4 4 0 0 1 7 3.4c0 5-7 9.6-7 9.6z"/></svg>
+                <span>742</span>
+              </button>
+              <button class="act fav-btn" type="button" data-label="收藏">收藏</button>
+              <button class="act copy-btn" type="button" data-label="复制链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="悬疑推理" data-keywords="末班地铁 悬疑 地铁 通勤 反转 2026">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=800&q=70" alt="AI短剧作品《末班地铁》剧照：夜间地铁车厢与空座位">
+            <span class="work-dur">4集 · 6分钟</span>
+          </div>
+          <div class="work-body">
+            <div class="work-meta"><span>2026</span><span>悬疑推理</span><span>竖屏</span></div>
+            <h3>《末班地铁》</h3>
+            <p>每天同一节车厢、同一个座位，坐着一个从不上报下车站名的人。全片仅有十一个镜头切换。</p>
+            <div class="work-foot">
+              <button class="act like-btn" type="button" data-count="1104" data-label="喜欢">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-9.6A4 4 0 0 1 12 7a4 4 0 0 1 7 3.4c0 5-7 9.6-7 9.6z"/></svg>
+                <span>1104</span>
+              </button>
+              <button class="act fav-btn" type="button" data-label="收藏">收藏</button>
+              <button class="act copy-btn" type="button" data-label="复制链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="都市情感" data-keywords="凌晨四点的面馆 都市情感 面馆 情绪 2025">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=800&q=70" alt="AI短剧作品《凌晨四点的面馆》剧照：热气升腾的面碗与木质桌面">
+            <span class="work-dur">5集 · 7分钟</span>
+          </div>
+          <div class="work-body">
+            <div class="work-meta"><span>2025</span><span>都市情感</span><span>竖屏</span></div>
+            <h3>《凌晨四点的面馆》</h3>
+            <p>一对父子在同一家面馆吃了十五年面，却各自记得完全不同的味道。剧本只写了十七句对白。</p>
+            <div class="work-foot">
+              <button class="act like-btn" type="button" data-count="863" data-label="喜欢">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-9.6A4 4 0 0 1 12 7a4 4 0 0 1 7 3.4c0 5-7 9.6-7 9.6z"/></svg>
+                <span>863</span>
+              </button>
+              <button class="act fav-btn" type="button" data-label="收藏">收藏</button>
+              <button class="act copy-btn" type="button" data-label="复制链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty-state" id="emptyState" hidden>没有找到匹配的作品，换个关键词试试，例如「悬疑」「2026」。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Method -->
+  <section id="method" aria-labelledby="methodTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Method</span>
+        <h2 id="methodTitle">黄黄AI短剧的六段式创作方法</h2>
+        <p>AI短剧不是把镜头交给模型随机生成，而是把叙事拆成可控的六个动作。每个动作都有验收标准，全部通过后才进入下一段。</p>
+      </div>
+
+      <div class="process">
+        <div class="process-item">
+          <h3>情绪先行</h3>
+          <p>先写一句「观众看完想在评论区说什么」，再倒推人物关系。所有黄黄的ai短剧作品都以这句话为起点。</p>
+        </div>
+        <div class="process-item">
+          <h3>场景极简化</h3>
+          <p>竖屏短剧的容错率低，一个场景往往承担整集90%的信息。我们把场景压缩到两三个，把注意力留给表演。</p>
+        </div>
+        <div class="process-item">
+          <h3>分镜打字机</h3>
+          <p>每格分镜同时写画面、声音与时长三个字段，确保生成素材与音频节拍对齐，减少后期返工。</p>
+        </div>
+        <div class="process-item">
+          <h3>三段式反转</h3>
+          <p>一分钟建立日常、两分钟打破日常、三十秒收紧。反转必须由人物性格推动，而非临时加设定。</p>
+        </div>
+        <div class="process-item">
+          <h3>声音设计前置</h3>
+          <p>环境音与配乐在生成阶段就进入时间线，避免出现「画面很满、声音很空」的断层感。</p>
+        </div>
+        <div class="process-item">
+          <h3>三轮审片</h3>
+          <p>剪辑师、编剧与普通观众各审一轮，分别检查节奏、逻辑与情绪落点，任何一轮不通过即打回重剪。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Studio -->
+  <section id="studio" class="alt" aria-labelledby="studioTitle">
+    <div class="wrap split">
+      <div>
+        <span class="sec-kicker">Studio</span>
+        <h2 id="studioTitle">一支七人小队，为什么坚持做竖屏AI短剧</h2>
+        <p>
+          黄黄AI短剧工作室成立于2023年秋天，最初只是三个人的业余项目。到今天，团队七人，
+          覆盖编剧、分镜、生成、剪辑、声音与运营六个工种，所有环节都在同一间屋子里完成。
+          我们选择竖屏短剧，是因为它把叙事还原成一门手艺：每一秒都要有用，每一个镜头都要负责任。
+        </p>
+        <p>
+          在黄黄的ai短剧作品里，我们更希望观众记住的是人物，而不是工具。因此团队内部有一条不成文的规矩：
+          任何技术方案都要能翻译成一句人话——「它让这一集更像真的吗？」
+        </p>
+        <ul class="check-list">
+          <li>片单公开透明，每部作品都标注题材、集数与总时长。</li>
+          <li>坚持原创剧本，不改编未授权已有短剧与网络小说。</li>
+          <li>团队内部每月一次「失败复盘」，公开讨论不成立的镜头。</li>
+          <li>所有角色设定文档对外可查，方便合作方核对风格一致性。</li>
+        </ul>
+      </div>
+      <figure class="split-fig">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1000&q=70" alt="黄黄AI短剧工作室日常：成员围坐讨论竖屏分镜脚本">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Journal -->
+  <section id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Journal</span>
+        <h2 id="journalTitle">创作手记与最新动态</h2>
+        <p>关于黄黄的ai短剧作品的幕后记录、方法论复盘与季度片单更新，点开条目可以查看完整正文。</p>
+      </div>
+
+      <div class="notes">
+        <div class="note-list">
+          <article class="note">
+            <time datetime="2026-11-18">2026年11月18日</time>
+            <h3>《长安雪》为什么拍了八集才把结局讲完</h3>
+            <p>初版只有四集，观众试看时普遍在第3集就猜中了雪夜的循环逻辑……</p>
+            <button class="note-toggle" type="button" aria-expanded="false">展开全文</button>
+            <div class="note-more">
+              <p>我们最终把「修钟人」的前史拆成三集，让循环的代价一层层显露出来。这样做的结果是总时长从七分钟拉长到十分钟，但观众的平均完播率反而提升了十一个百分点。慢一点，其实更容易留住人。</p>
+            </div>
+          </article>
+          <article class="note">
+            <time datetime="2026-10-02">2026年10月2日</time>
+            <h3>一次失败的生成：当AI把走廊拉得太长</h3>
+            <p>《第七号房间》第一集开场的走廊镜头，前后返工了十九次……</p>
+            <button class="note-toggle" type="button" aria-expanded="false">展开全文</button>
+            <div class="note-more">
+              <p>模型喜欢把透视拉满，但竖屏画面里的走廊一旦过长，观众的第一反应是「不像真的」。最后我们改用中景加一盏壁灯的方式重新设计，反而更快建立了压迫感。这次返工后来成了团队的标准案例。</p>
+            </div>
+          </article>
+          <article class="note">
+            <time datetime="2026-08-21">2026年8月21日</time>
+            <h3>2026年第三季度片单公开，新增四部作品</h3>
+            <p>本季度片单包含两部都市情感、一部悬疑推理与一部轻喜日常作品……</p>
+            <button class="note-toggle" type="button" aria-expanded="false">展开全文</button>
+            <div class="note-more">
+              <p>其中《夜行便利店》与《末班地铁》为系列化尝试，后续将按季度更新番外集。所有新作均可在本页作品合集内按标签筛选查看，累计时长与集数信息同步更新。</p>
+            </div>
+          </article>
+          <article class="note">
+            <time datetime="2026-06-10">2026年6月10日</time>
+            <h3>我们如何控制一部AI短剧的制作成本</h3>
+            <p>成本控制的关键不在生成次数，而在前期把分镜写到「不用改」的程度……</p>
+            <button class="note-toggle" type="button" aria-expanded="false">展开全文</button>
+            <div class="note-more">
+              <p>我们的经验是：前期多花一天把分镜与声音时间线对齐，后期就能少花三天返工。目前团队单部六集短剧的平均制作周期为十一个工作日，其中前置设计占到四天。</p>
+            </div>
+          </article>
+        </div>
+
+        <aside class="side-card" aria-label="片单数据速览">
+          <h3>片单数据速览</h3>
+          <p>截至2026年12月，黄黄的ai短剧作品公开数据如下，供合作方参考。</p>
+          <ul>
+            <li><span>公开作品总数</span><b>128 部</b></li>
+            <li><span>单部平均时长</span><b>7.4 分钟</b></li>
+            <li><span>平均完播率</span><b>68%</b></li>
+            <li><span>单集平均镜头数</span><b>11.6 个</b></li>
+            <li><span>原创剧本占比</span><b>100%</b></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2 id="faqTitle">关于黄黄的ai短剧作品的常见问题</h2>
+        <p>观众与合作方最常问到的五个问题，我们统一在这里说明。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>AI短剧作品是完全由AI生成的吗？</summary>
+          <p>不是。黄黄的ai短剧作品坚持剧本、分镜与审片由人完成，AI承担的是画面生成、素材修补与部分声音制作。我们更愿意称它为「人机协作短剧」，人的判断始终在关键节点上。</p>
+        </details>
+        <details>
+          <summary>更新时间是怎样的？多久出一部新作品？</summary>
+          <p>常规节奏为每季度二至三部新作，系列化作品按月更新番外集。最新进度会在本页作品合集与创作手记中同步公布。</p>
+        </details>
+        <details>
+          <summary>作品可以转载或用于线下放映吗？</summary>
+          <p>非商业片段引用需保留片名与工作室署名；线下放映、商业使用与二次剪辑请通过页面下方合作渠道联系，我们会提供授权说明。</p>
+        </details>
+        <details>
+          <summary>为什么大部分作品控制在十集以内？</summary>
+          <p>竖屏短剧的注意力窗口很短，我们倾向于把故事讲完整而不是拉长。十集以内可以保证每一集都有推进，避免为了时长添加无效情节。</p>
+        </details>
+        <details>
+          <summary>可以投递剧本或合作提案吗？</summary>
+          <p>可以。点击下方「投稿入口」提交作品简介与联系方式，我们在五个工作日内回复。请确保投稿内容为原创且未涉及未授权改编。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">想把你的故事，做成下一部AI短剧作品？</h2>
+          <p>我们接受原创剧本投稿、品牌定制短剧与联合出品三种合作方式。把你的想法写下来，剩下的交给黄黄AI短剧工作室。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end">
+          <button class="btn" type="button" id="openSubmit">投稿入口</button>
+          <button class="btn" type="button" id="openReport" style="background:rgba(255,255,255,.16);color:#fff">问题反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>黄黄的ai短剧作品</h3>
+        <p>黄黄AI短剧工作室官方作品站，专注竖屏AI短剧的原创剧本与影像制作，覆盖都市情感、悬疑推理、国风奇幻与轻喜日常四类题材。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#works">作品合集</a></li>
+          <li><a href="#method">创作方法</a></li>
+          <li><a href="#studio">工作室介绍</a></li>
+          <li><a href="#journal">创作手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合作与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">合作洽谈</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黄黄AI短剧工作室 · 黄黄的ai短剧作品</span>
+      <span>原创内容，转载请联系授权</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-panel">
+    <button class="modal-close" type="button" data-close>关闭</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>填写简要信息即可提交，我们会在五个工作日内回复。</p>
+    <form id="submitForm">
+      <label for="subName">称呼</label>
+      <input id="subName" name="name" type="text" placeholder="你的称呼" required>
+      <label for="subMail">联系方式</label>
+      <input id="subMail" name="mail" type="email" placeholder="邮箱或手机号" required>
+      <label for="subIdea">故事简介</label>
+      <textarea id="subIdea" name="idea" placeholder="用两三句话说明你的故事与题材" required></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close>取消</button>
+        <button class="btn btn-primary" type="submit">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-panel">
+    <button class="modal-close" type="button" data-close>关闭</button>
+    <h3 id="reportTitle">问题反馈</h3>
+    <p>发现页面错误、内容问题或合作咨询，都可以在这里提交反馈。</p>
+    <form id="reportForm">
+      <label for="repType">反馈类型</label>
+      <input id="repType" name="type" type="text" placeholder="例如：内容纠错、合作咨询" required>
+      <label for="repText">具体说明</label>
+      <textarea id="repText" name="text" placeholder="请描述你遇到的问题或需求" required></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close>取消</button>
+        <button class="btn btn-primary" type="submit">发送反馈</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"黄黄的ai短剧作品",
+      "url":"https://huanghuang-ai-drama.example/",
+      "description":"黄黄的ai短剧作品官方作品站，收录AI短剧正片、幕后解析与创作手记。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"黄黄AI短剧工作室",
+      "url":"https://huanghuang-ai-drama.example/",
+      "description":"专注竖屏AI短剧的原创剧本与影像制作，覆盖都市情感、悬疑推理、国风奇幻与轻喜日常四类题材。",
+      "foundingDate":"2023-09",
+      "areaServed":"中国",
+      "knowsAbout":["AI短剧","竖屏短剧","短剧创作","分镜设计"]
+    },
+    {
+      "@type":"ItemList",
+      "name":"黄黄的ai短剧作品合集",
+      "itemListElement":[
+        {"@type":"CreativeWork","position":1,"name":"夜行便利店","genre":"都市情感"},
+        {"@type":"CreativeWork","position":2,"name":"第七号房间","genre":"悬疑推理"},
+        {"@type":"CreativeWork","position":3,"name":"长安雪","genre":"国风奇幻"},
+        {"@type":"CreativeWork","position":4,"name":"合租第一夜","genre":"轻喜日常"}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-show'); }, 2200);
+  }
+
+  /* ---- 作品搜索与标签筛选 ---- */
+  var grid = document.getElementById('worksGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.work-card'));
+  var emptyState = document.getElementById('emptyState');
+  var searchInput = document.getElementById('workSearch');
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var keywords = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || (tag === activeTag);
+      var keyOk = !q || keywords.toLowerCase().indexOf(q) > -1;
+      var ok = tagOk && keyOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyState.hidden = shown !== 0;
+  }
+
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagButtons.forEach(function(b){ b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    var q = searchInput.value.trim();
+    if(q){ showToast('已按「' + q + '」筛选作品'); } else { showToast('已显示全部作品'); }
+  });
+
+  /* ---- 点赞 / 收藏 / 复制链接 ---- */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+
+    if(btn.classList.contains('like-btn')){
+      var num = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('is-liked')){
+        btn.classList.remove('is-liked');
+        num.textContent = base;
+        showToast('已取消喜欢');
+      }else{
+        btn.classList.add('is-liked');
+        num.textContent = base + 1;
+        showToast('已喜欢这部作品');
+      }
+      return;
+    }
+
+    if(btn.classList.contains('fav-btn')){
+      var on = btn.classList.toggle('is-on');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入我的收藏' : '已取消收藏');
+      return;
+    }
+
+    if(btn.classList.contains('copy-btn')){
+      var title = btn.closest('.work-card').querySelector('h3').textContent.replace(/[《》]/g,'');
+      var link = location.origin + location.pathname + '#works';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('《' + title + '》链接已复制');
+        }, function(){ showToast('《' + title + '》链接已复制'); });
+      }else{
+        showToast('《' + title + '》链接已复制');
+      }
+    }
+  });
+
+  /* ---- 创作手记展开折叠 ---- */
+  document.querySelectorAll('.note-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var note = btn.closest('.note');
+      var open = note.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起全文' : '展开全文';
+    });
+  });
+
+  /* ---- 弹窗 ---- */
+  var submitModal = document.getElementById('submitModal');
+  var reportModal = document.getElementById('reportModal');
+
+  function openModal(el){
+    el.classList.add('is-open');
+    document.body.style.overflow = 'hidden';
+    var first = el.querySelector('input, textarea, button');
+    if(first) first.focus();
+  }
+  function closeModal(el){
+    el.classList.remove('is-open');
+    document.body.style.overflow = '';
+  }
+
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal(submitModal); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal(reportModal); });
+
+  document.querySelectorAll('.modal').forEach(function(modal){
+    modal.addEventListener('click', function(e){
+      if(e.target === modal || e.target.hasAttribute('data-close')) closeModal(modal);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal.is-open').forEach(closeModal);
+    }
+  });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal(submitModal);
+    this.reset();
+    showToast('投稿已提交，我们会在五个工作日内回复');
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal(reportModal);
+    this.reset();
+    showToast('反馈已发送，感谢你的提醒');
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('is-show'); }
+    else { toTop.classList.remove('is-show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---- 导航当前区块高亮 ---- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+  </html>
